@@ -25,4 +25,6 @@ docker compose up --build -d
 
 Open `http://localhost:8080`. To use another host port, set `APP_PORT` before starting Compose, for example `$env:APP_PORT = "80"`.
 
+For a separately deployed client Docker service, set its `API_UPSTREAM` environment variable to your API origin (for example, `https://hotel-booking-nlo9.onrender.com`). The Compose setup uses `http://api:5000` automatically.
+
 View logs with `docker compose logs -f`; stop the services with `docker compose down`.
