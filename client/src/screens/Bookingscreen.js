@@ -35,7 +35,7 @@ function Bookingscreen() {
           };
   
           // Make the POST request with the roomid and token in headers
-          const { data } = await axios.post('http://127.0.0.1:5000/api/rooms/getroombyid', { roomid }, config);
+          const { data } = await axios.post('/api/rooms/getroombyid', { roomid }, config);
   
           // Update room details and total amount
           setroom(data);

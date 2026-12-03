@@ -14,7 +14,7 @@ export const UserContext = createContext(null);
 function App() {
   const [user, setUser] = useState(null);
   useEffect(() => {
-    axios.get('http://127.0.0.1:5000/api/users/verify', {
+    axios.get('/api/users/verify', {
       headers: {
         Authorization: `Bearer ${localStorage.getItem('token')}`
       }
