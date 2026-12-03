@@ -50,6 +50,11 @@ function Navbar() {
                     <a class="dropdown-item" href="/profile">
                       Profile
                     </a>
+                    {user.isAdmin && (
+                      <a class="dropdown-item" href="/admin">
+                        Admin Dashboard
+                      </a>
+                    )}
                     <a class="dropdown-item" href="#" onClick={logout}>
                       Logout
                     </a>
